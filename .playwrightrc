@@ -1,0 +1,6 @@
+{
+  "typescript": false,
+  "javascript": true,
+  "eslint": false,
+  "prettier": false
+}
